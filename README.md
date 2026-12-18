@@ -15,6 +15,9 @@
 
 - **Canlı altyazı:** Yayıncının konuşmasını bilgisayarında yazıya döker (Whisper) ve Türkçeye çevirir. Konuşma sürerken metin akar, cümle bitince netleşir.
 - **Sohbet çevirisi:** Twitch ve Kick sohbetini okur, yabancı dildeki mesajların altına çevirisini yazar. Türkçe yazdığını Japoncaya çevirip sohbete gönderebilirsin.
+- **Emote, rozet ve sohbet geçmişi:** Twitch, 7TV, BTTV, FFZ ve Kick emote'ları resim olarak görünür ve çeviriyi bozmaz. Kanala girince son mesajlar hazır gelir; duyuru, baskın, abonelik ve Kick anketleri Türkçe gösterilir.
+- **Canlı yayını geri sarma:** Kaçırdığın cümleyi 10 saniye geri alıp tekrar dinle; altyazı da oradan gelir. Canlı yayını duraklatıp sonra kaldığın yerden devam edebilirsin.
+- **Sadece ses modu:** Görüntüyü kapat, ekran kartı tamamen ses tanımaya kalsın. Her yayıncının ses seviyesi ayrı hatırlanır.
 - **Takip edilenler:** Twitch hesabını bağla, takip ettiğin kanallardan yayında olanlar solda listelensin. Kick takip listeni de içe aktarabilirsin. Biri yayına başlayınca bildirim gelir.
 - **Japonca çalışmak için:** Kanjilerin üstünde okunuş (furigana), cümleye tıklayınca kelime kelime anlam, kelime defteri ve Anki'ye aktarma, çeviriyi geciktiren öğrenme modu.
 - **Kayıtlı yayın, klip ve YouTube:** Bağlantıyı yapıştır, ileri-geri sararak çeviriyle izle.
