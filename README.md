@@ -18,6 +18,9 @@
 - **Emote, rozet ve sohbet geçmişi:** Twitch, 7TV, BTTV, FFZ ve Kick emote'ları resim olarak görünür ve çeviriyi bozmaz. Kanala girince son mesajlar hazır gelir; duyuru, baskın, abonelik ve Kick anketleri Türkçe gösterilir.
 - **Canlı yayını geri sarma:** Kaçırdığın cümleyi 10 saniye geri alıp tekrar dinle; altyazı da oradan gelir. Canlı yayını duraklatıp sonra kaldığın yerden devam edebilirsin.
 - **Sadece ses modu:** Görüntüyü kapat, ekran kartı tamamen ses tanımaya kalsın. Her yayıncının ses seviyesi ayrı hatırlanır.
+- **Keşfet:** Ana sayfada takip ettiklerin küçük resimli kartlarla ve dil etiketiyle görünür. Popüler ve Gözat sayfalarında dil seçerek (ör. sadece Japonca) yayın bulursun.
+- **Çoklu izleme:** 6 yayına kadar aynı anda izle; tıkladığın yayının sesi ve sohbeti açılır, istersen sadece onu çevirir.
+- **İstatistikler:** Ne kadar izlediğin, en çok izlediğin kanallar, çevrilen cümleler ve yeni kelimeler. Sadece senin bilgisayarında tutulur.
 - **Takip edilenler:** Twitch hesabını bağla, takip ettiğin kanallardan yayında olanlar solda listelensin. Kick takip listeni de içe aktarabilirsin. Biri yayına başlayınca bildirim gelir.
 - **Japonca çalışmak için:** Kanjilerin üstünde okunuş (furigana), cümleye tıklayınca kelime kelime anlam, kelime defteri ve Anki'ye aktarma, çeviriyi geciktiren öğrenme modu.
 - **Kayıtlı yayın, klip ve YouTube:** Bağlantıyı yapıştır, ileri-geri sararak çeviriyle izle.
